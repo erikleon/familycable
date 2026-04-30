@@ -1,4 +1,11 @@
+# .gitignore for FamilyCable project
 internal.*.md
+.vscode/
+media/movies/*
+media/tv/*
+media/music/*
+.DS_Store
+*.log
 
 # Cache / transcodes
 cache/
