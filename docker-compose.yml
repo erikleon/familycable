@@ -1,0 +1,20 @@
+version: "3.8"
+services:
+  jellyfin:
+    image: jellyfin/jellyfin:latest
+    container_name: jellyfin
+    network_mode: host
+    volumes:
+      - ./config/jellyfin:/config
+      - ./cache/jellyfin:/cache
+      - ~/Movies/content:/media:ro # ← point to your actual media
+    restart: unless-stopped
+
+  ersatztv:
+    image: jasongdove/ersatztv:latest
+    container_name: ersatztv
+    ports:
+      - "8409:8409"
+    volumes:
+      - ./config/ersatztv:/root/.local/share/ersatztv
+    restart: unless-stopped
