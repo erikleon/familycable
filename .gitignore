@@ -1,0 +1,24 @@
+internal.*.md
+
+# Cache / transcodes
+cache/
+
+# Secrets
+config/ersatztv/*-secrets.json
+
+# SQLite databases
+config/ersatztv/*.sqlite3
+config/ersatztv/*.sqlite3-shm
+config/ersatztv/*.sqlite3-wal
+
+# Generated / runtime data
+config/ersatztv/cache/
+config/ersatztv/data-protection/
+config/ersatztv/logs/
+config/ersatztv/search-index/
+config/ersatztv/temp-pool/
+
+config/jellyfin/data/
+config/jellyfin/log/
+config/jellyfin/metadata/
+config/jellyfin/root/
